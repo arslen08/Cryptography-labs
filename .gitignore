@@ -1,0 +1,13 @@
+# .NET build output
+**/bin/
+**/obj/
+
+*.csproj
+
+# IDE settings
+.vs/
+.vscode/
+
+# Generated encryption/decryption output
+*.enc
+*.dec
