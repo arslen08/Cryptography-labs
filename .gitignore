@@ -6,3 +6,5 @@
 
 *.enc
 *.dec
+
+test_output/
